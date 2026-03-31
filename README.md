@@ -1,93 +1,92 @@
 # 📊 Zomato Sales Analysis Dashboard (Excel)
 
-## 📌 Overview
-This project focuses on analyzing food delivery sales data to uncover key business insights using Microsoft Excel.
+## 📌 Project Overview
+This project focuses on analyzing food delivery sales data to understand customer behavior, revenue distribution, and operational trends.
 
-The goal was not just to build a dashboard, but to understand patterns in customer behavior, sales performance, and operational trends.
+The goal was to move beyond basic reporting and identify **actionable business insights** that can help improve decision-making.
 
 ---
 
 ## 📂 Dataset
-- Source: Simulated Zomato-style dataset
-- Includes:
-  - Order Date
-  - City / State
-  - Food Category (Veg / Non-Veg)
-  - Ratings & Review Count
-  - Total Sales
-  - Order Volume
+- Simulated Zomato-style dataset
+- Key features:
+  - Order Date (for time-based analysis)
+  - City & State (location performance)
+  - Food Type (Veg / Non-Veg)
+  - Ratings & Reviews
+  - Total Sales & Order Volume
 
 ---
 
-## 🛠 Tools Used
+## 🛠 Tools & Techniques
 - Microsoft Excel
-  - Pivot Tables
-  - Pivot Charts
-  - Slicers (interactive filtering)
-  - GETPIVOTDATA
-  - Data Cleaning functions
+  - Pivot Tables & Pivot Charts
+  - Slicers for dynamic filtering
+  - GETPIVOTDATA for KPI calculations
+  - Data Cleaning & Standardization
 
 ---
 
 ## 📊 Key KPIs
-- Total Sales: ₹53.01M  
-- Total Orders: 197K+  
-- Average Order Value (AOV): ₹268.51  
-- Average Rating: 4.34  
-- Total Reviews: 5.59M  
+- **Total Sales:** ₹53.01M  
+- **Total Orders:** 197K+  
+- **Average Order Value (AOV):** ₹268.51  
+- **Average Rating:** 4.34  
+- **Total Reviews:** 5.59M  
 
 ---
 
 ## 🔍 Key Insights
 
-- Revenue is highly concentrated in a few cities, with Bengaluru leading significantly
-- Veg category contributes ~66% of total sales, indicating strong volume-driven demand
-- Sales show consistent weekly patterns but lack strong growth trends
-- Weekends (especially Saturday) generate peak sales
-- A noticeable drop in February suggests potential seasonal or operational factors
+- Revenue is heavily concentrated in a few cities, with Bengaluru contributing the highest share  
+- Veg orders account for ~66% of total sales, indicating strong volume-driven demand  
+- Weekly sales trends are stable but show limited growth momentum  
+- Peak sales occur during weekends, especially Saturdays  
+- A noticeable dip in February suggests potential seasonal or operational challenges  
 
 ---
 
 ## 💼 Business Recommendations
 
-- Reduce dependency on top-performing cities by expanding in mid-tier markets  
-- Leverage weekend demand through targeted promotions and pricing strategies  
-- Improve growth by focusing on customer acquisition and retention  
-- Investigate monthly dips to identify operational inefficiencies  
+- Diversify revenue by expanding focus to mid-performing cities  
+- Leverage weekend demand through targeted offers and pricing strategies  
+- Improve customer retention to drive growth beyond stable trends  
+- Investigate seasonal dips to identify operational inefficiencies  
 
 ---
 
 ## 📈 Dashboard Features
 
 - Interactive slicers (Month, Category, Location)
-- Monthly, weekly, and daily sales trends
-- Sales distribution by city and food type
-- KPI summary panel for quick insights
+- Sales trends (Daily, Monthly, Weekly)
+- City-wise performance analysis
+- Food category distribution
+- KPI summary panel
 
 ---
 
-## 🧠 What I Learned
+## 🧠 Key Learnings
 
-- Importance of data cleaning and standardization  
-- Moving beyond charts to actual business insights  
-- Building interactive dashboards for decision-making  
-- Understanding how data translates into business strategy  
+- Importance of data cleaning (handling inconsistent values)
+- Building dynamic dashboards using Pivot Tables
+- Translating raw data into business insights
+- Identifying patterns and making data-driven recommendations
 
 ---
 
 ## 🚀 Future Improvements
 
-- Add profit and cost analysis  
+- Add profit and cost analysis for deeper insights  
 - Integrate SQL for backend data processing  
-- Build a Power BI version for advanced visualization  
+- Rebuild dashboard using Power BI for advanced visualization  
 
 ---
 
-## 📎 Project File
-- Excel Dashboard: `Zomato Sales Analysis.xlsx`
+## 📎 Files Included
+- `Zomato Sales Analysis.xlsx` → Interactive dashboard
 
 ---
 
-## 🤝 Connect With Me
-I’m actively looking for opportunities in Data Analytics.  
-Feel free to connect or share feedback!
+## 🤝 Let’s Connect
+I am actively looking for opportunities in Data Analytics.  
+Open to feedback, collaboration, and learning opportunities.
